@@ -1,0 +1,85 @@
+Súhrnné výsledky hlasovania za okresy,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+Kód kraja,Názov kraja,Kód územného obvodu,Názov územného obvodu,Kód okresu,Názov okresu,Počet okrskov,Počet zapísaných voličov,Počet zúčastnených voličov,"Účasť voličov
+v %",Počet odovzdaných obálok osobne,Podiel odovzdaných obálok osobne v %,Počet návratných obálok z cudziny,Podiel návratných obálok z cudziny v %,Počet platných hlasov spolu,Podiel platných hlasov spolu v %
+,,,,,,,,,,,,,,,
+1,Bratislavský kraj,101,Bratislava,101,Bratislava I,  34, 39 166, 30 847,78.75, 29 656,96.13,  946,3.06, 30 370,98.45
+1,Bratislavský kraj,101,Bratislava,102,Bratislava II,  108, 104 065, 76 366,73.38, 74 944,98.13, 1 368,1.79, 75 534,98.91
+1,Bratislavský kraj,101,Bratislava,103,Bratislava III,  68, 60 803, 45 972,75.60, 44 843,97.54,  965,2.09, 45 425,98.81
+1,Bratislavský kraj,101,Bratislava,104,Bratislava IV,  88, 86 073, 65 088,75.61, 63 708,97.87, 1 285,1.97, 64 498,99.09
+1,Bratislavský kraj,101,Bratislava,105,Bratislava V,  104, 113 230, 74 791,66.05, 73 351,98.07, 1 375,1.83, 74 113,99.09
+1,Bratislavský kraj,102,Malacky,106,Malacky,  56, 61 577, 42 371,68.80, 41 959,99.02,  376,0.88, 41 829,98.72
+1,Bratislavský kraj,103,Pezinok,107,Pezinok,  53, 54 622, 41 353,75.70, 40 798,98.65,  531,1.28, 40 936,98.99
+1,Bratislavský kraj,104,Senec,108,Senec,  71, 71 385, 54 930,76.94, 54 244,98.75,  652,1.18, 54 406,99.04
+2,Trnavský kraj,201,Dunajská Streda,201,Dunajská Streda,  124, 102 439, 63 632,62.11, 63 286,99.45,  300,0.47, 62 964,98.95
+2,Trnavský kraj,202,Galanta,202,Galanta,  84, 78 575, 51 474,65.50, 51 107,99.28,  343,0.66, 50 902,98.88
+2,Trnavský kraj,203,Piešťany,204,Piešťany,  63, 53 027, 36 756,69.31, 36 203,98.49,  531,1.44, 36 388,98.99
+2,Trnavský kraj,204,Senica,205,Senica,  53, 49 769, 32 465,65.23, 32 157,99.05,  290,0.89, 32 054,98.73
+2,Trnavský kraj,204,Senica,206,Skalica,  44, 38 895, 25 825,66.39, 25 584,99.06,  224,0.86, 25 507,98.76
+2,Trnavský kraj,205,Trnava,203,Hlohovec,  46, 36 706, 25 045,68.23, 24 795,99.00,  228,0.91, 24 745,98.80
+2,Trnavský kraj,205,Trnava,207,Trnava,  120, 107 793, 77 523,71.91, 76 671,98.90,  793,1.02, 76 678,98.91
+3,Trenčiansky kraj,301,Bánovce nad Bebravou,301,Bánovce nad Bebravou,  62, 29 668, 20 404,68.77, 20 190,98.95,  204,0.99, 20 170,98.85
+3,Trenčiansky kraj,302,Nové Mesto nad Váhom,303,Myjava,  32, 22 108, 14 714,66.55, 14 498,98.53,  205,1.39, 14 573,99.04
+3,Trenčiansky kraj,302,Nové Mesto nad Váhom,304,Nové Mesto nad Váhom,  67, 50 940, 35 402,69.49, 34 993,98.84,  402,1.13, 35 051,99.00
+3,Trenčiansky kraj,303,Považská Bystrica,306,Považská Bystrica,  68, 51 168, 35 964,70.28, 35 443,98.55,  503,1.39, 35 617,99.03
+3,Trenčiansky kraj,303,Považská Bystrica,308,Púchov,  53, 37 164, 25 817,69.46, 25 521,98.85,  291,1.12, 25 577,99.07
+3,Trenčiansky kraj,304,Prievidza,305,Partizánske,  52, 37 271, 25 158,67.50, 24 815,98.63,  316,1.25, 24 897,98.96
+3,Trenčiansky kraj,304,Prievidza,307,Prievidza,  138, 111 204, 75 959,68.30, 74 657,98.28, 1 172,1.54, 75 124,98.90
+3,Trenčiansky kraj,305,Trenčín,302,Ilava,  60, 48 407, 33 604,69.41, 33 146,98.63,  436,1.29, 33 275,99.02
+3,Trenčiansky kraj,305,Trenčín,309,Trenčín,  116, 93 507, 67 575,72.26, 66 226,98.00, 1 150,1.70, 66 773,98.81
+4,Nitriansky kraj,401,Komárno,401,Komárno,  108, 84 408, 44 527,52.75, 44 240,99.35,  269,0.60, 44 000,98.81
+4,Nitriansky kraj,402,Levice,402,Levice,  163, 92 194, 56 970,61.79, 56 263,98.75,  644,1.13, 56 299,98.82
+4,Nitriansky kraj,403,Nitra,403,Nitra,  163, 135 601, 93 675,69.08, 92 500,98.74, 1 101,1.17, 92 603,98.85
+4,Nitriansky kraj,403,Nitra,407,Zlaté Moravce,  46, 34 266, 23 837,69.56, 23 575,98.90,  244,1.02, 23 509,98.62
+4,Nitriansky kraj,404,Nové Zámky,404,Nové Zámky,  143, 116 073, 71 527,61.62, 70 921,99.15,  576,0.80, 70 647,98.76
+4,Nitriansky kraj,405,Šaľa,405,Šaľa,  43, 42 547, 26 463,62.19, 26 229,99.11,  215,0.81, 26 054,98.45
+4,Nitriansky kraj,406,Topoľčany,406,Topoľčany,  88, 59 560, 40 085,67.30, 39 626,98.85,  426,1.06, 39 714,99.07
+5,Žilinský kraj,501,Čadca,502,Čadca,  77, 72 982, 46 938,64.31, 46 500,99.06,  408,0.86, 46 129,98.27
+5,Žilinský kraj,502,Dolný Kubín,503,Dolný Kubín,  42, 31 690, 22 942,72.39, 22 493,98.04,  438,1.90, 22 701,98.94
+5,Žilinský kraj,503,Liptovský Mikuláš,505,Liptovský Mikuláš,  96, 61 165, 42 787,69.95, 42 045,98.26,  727,1.69, 42 265,98.78
+5,Žilinský kraj,504,Martin,506,Martin,  107, 78 015, 54 666,70.07, 53 720,98.26,  916,1.67, 54 094,98.95
+5,Žilinský kraj,504,Martin,509,Turčianske Teplice,  32, 13 691, 9 444,68.97, 9 346,98.96,  95,1.00, 9 341,98.90
+5,Žilinský kraj,505,Námestovo,507,Námestovo,  45, 46 406, 33 559,72.31, 33 141,98.75,  387,1.15, 33 089,98.59
+5,Žilinský kraj,505,Námestovo,510,Tvrdošín,  32, 28 637, 21 606,75.44, 21 239,98.30,  349,1.61, 21 376,98.93
+5,Žilinský kraj,506,Ružomberok,508,Ružomberok,  58, 47 521, 33 490,70.47, 32 884,98.19,  542,1.61, 33 077,98.76
+5,Žilinský kraj,507,Žilina,501,Bytča,  34, 25 033, 17 488,69.85, 17 329,99.09,  152,0.86, 17 278,98.79
+5,Žilinský kraj,507,Žilina,504,Kysucké Nové Mesto,  28, 26 577, 18 785,70.68, 18 615,99.09,  165,0.87, 18 574,98.87
+5,Žilinský kraj,507,Žilina,511,Žilina,  157, 130 613, 94 458,72.31, 93 003,98.45, 1 400,1.48, 93 418,98.89
+6,Banskobystrický kraj,601,Banská Bystrica,601,Banská Bystrica,  129, 90 554, 64 361,71.07, 62 889,97.71, 1 451,2.25, 63 677,98.93
+6,Banskobystrický kraj,602,Brezno,603,Brezno,  67, 50 189, 30 978,61.72, 30 496,98.44,  471,1.52, 30 537,98.57
+6,Banskobystrický kraj,603,Lučenec,606,Lučenec,  95, 57 356, 31 604,55.10, 31 089,98.37,  503,1.59, 31 112,98.44
+6,Banskobystrický kraj,603,Lučenec,607,Poltár,  38, 17 283, 10 625,61.47, 10 499,98.81,  122,1.14, 10 460,98.44
+6,Banskobystrický kraj,604,Rimavská Sobota,608,Revúca,  66, 30 383, 15 600,51.34, 15 399,98.71,  185,1.18, 15 257,97.80
+6,Banskobystrický kraj,604,Rimavská Sobota,609,Rimavská Sobota,  151, 63 118, 34 355,54.42, 33 952,98.82,  377,1.09, 33 673,98.01
+6,Banskobystrický kraj,605,Veľký Krtíš,610,Veľký Krtíš,  85, 34 626, 20 131,58.13, 19 880,98.75,  242,1.20, 19 866,98.68
+6,Banskobystrický kraj,606,Zvolen,604,Detva,  45, 26 278, 17 413,66.26, 17 195,98.74,  209,1.20, 17 228,98.93
+6,Banskobystrický kraj,606,Zvolen,605,Krupina,  45, 17 912, 11 709,65.36, 11 569,98.80,  131,1.11, 11 556,98.69
+6,Banskobystrický kraj,606,Zvolen,611,Zvolen,  77, 55 194, 37 513,67.96, 36 774,98.03,  727,1.93, 37 151,99.03
+6,Banskobystrický kraj,607,Žiar nad Hronom,602,Banská Štiavnica,  24, 13 254, 8 712,65.73, 8 598,98.69,  105,1.20, 8 628,99.03
+6,Banskobystrický kraj,607,Žiar nad Hronom,612,Žarnovica,  33, 21 290, 14 112,66.28, 13 937,98.75,  172,1.21, 13 939,98.77
+6,Banskobystrický kraj,607,Žiar nad Hronom,613,Žiar nad Hronom,  56, 37 750, 25 042,66.33, 24 691,98.59,  339,1.35, 24 749,98.82
+7,Prešovský kraj,701,Bardejov,701,Bardejov,  116, 59 693, 38 444,64.40, 37 444,97.39,  869,2.26, 37 860,98.48
+7,Prešovský kraj,702,Humenné,702,Humenné,  88, 49 476, 30 209,61.05, 29 440,97.45,  762,2.52, 29 855,98.82
+7,Prešovský kraj,702,Humenné,705,Medzilaborce,  30, 9 094, 5 059,55.63, 4 956,97.96,  102,2.01, 4 993,98.69
+7,Prešovský kraj,702,Humenné,709,Snina,  48, 28 970, 16 289,56.22, 15 941,97.86,  327,2.00, 16 082,98.72
+7,Prešovský kraj,703,Kežmarok,703,Kežmarok,  68, 53 061, 31 187,58.77, 30 529,97.89,  645,2.06, 30 656,98.29
+7,Prešovský kraj,704,Poprad,704,Levoča,  47, 25 559, 15 887,62.15, 15 631,98.38,  242,1.52, 15 708,98.87
+7,Prešovský kraj,704,Poprad,706,Poprad,  90, 85 220, 56 644,66.46, 55 193,97.43, 1 417,2.50, 55 966,98.80
+7,Prešovský kraj,705,Prešov,707,Prešov,  167, 133 669, 90 443,67.66, 87 960,97.25, 2 329,2.57, 89 246,98.67
+7,Prešovský kraj,705,Prešov,708,Sabinov,  62, 43 695, 27 865,63.77, 27 463,98.55,  391,1.40, 27 478,98.61
+7,Prešovský kraj,706,Stará Ľubovňa,710,Stará Ľubovňa,  62, 39 767, 24 573,61.79, 24 131,98.20,  434,1.76, 24 220,98.56
+7,Prešovský kraj,707,Stropkov,711,Stropkov,  52, 15 998, 9 673,60.46, 9 416,97.34,  254,2.62, 9 584,99.07
+7,Prešovský kraj,708,Svidník,712,Svidník,  78, 25 558, 15 362,60.10, 15 047,97.94,  306,1.99, 15 189,98.87
+7,Prešovský kraj,709,Vranov nad Topľou,713,Vranov nad Topľou,  93, 60 422, 35 375,58.54, 34 806,98.39,  555,1.56, 34 799,98.37
+8,Košický kraj,801,Košice,802,Košice I,  59, 54 012, 35 317,65.38, 34 086,96.51, 1 203,3.40, 34 940,98.93
+8,Košický kraj,801,Košice,803,Košice II,  60, 64 790, 39 768,61.37, 38 498,96.80, 1 239,3.11, 39 371,99.00
+8,Košický kraj,801,Košice,804,Košice III,  26, 23 890, 14 569,60.98, 14 202,97.48,  357,2.45, 14 469,99.31
+8,Košický kraj,801,Košice,805,Košice IV,  54, 47 470, 30 508,64.26, 29 763,97.55,  737,2.41, 30 224,99.06
+8,Košický kraj,802,Košice - okolie,806,Košice - okolie,  147, 97 170, 59 230,60.95, 58 377,98.55,  830,1.40, 58 287,98.40
+8,Košický kraj,803,Michalovce,807,Michalovce,  132, 85 636, 46 093,53.82, 45 153,97.96,  917,1.98, 45 494,98.70
+8,Košický kraj,803,Michalovce,809,Sobrance,  52, 17 739, 10 407,58.66, 10 263,98.61,  141,1.35, 10 277,98.75
+8,Košický kraj,804,Rožňava,808,Rožňava,  88, 47 588, 26 720,56.14, 26 350,98.61,  347,1.29, 26 254,98.25
+8,Košický kraj,805,Spišská Nová Ves,801,Gelnica,  32, 23 726, 13 030,54.91, 12 845,98.58,  180,1.38, 12 809,98.30
+8,Košický kraj,805,Spišská Nová Ves,810,Spišská Nová Ves,  81, 73 357, 43 560,59.38, 42 559,97.70,  984,2.25, 42 953,98.60
+8,Košický kraj,806,Trebišov,811,Trebišov,  128, 81 015, 42 330,52.24, 41 799,98.74,  522,1.23, 41 565,98.19
+9,Zahraničie,900,Zahraničie,900,Zahraničie,  1, 4 116, 3 861,93.80,  0,0.00, 3 861,100.00, 3 825,99.06
